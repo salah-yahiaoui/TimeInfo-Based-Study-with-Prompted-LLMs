@@ -3,7 +3,7 @@
   "experiment_label": "Multi-pass",
   "model_name": "z-ai/glm-5",
   "model_slug": "z-ai__glm-5",
-  "prediction_file": "C:\\Users\\yahia\\Desktop\\paper\\NER_TemporalInfo_and_LLM\\corpus\\experiment\\pydanticai_openrouter_temporal_annotator\\timetank_temporal_annotation_experiment\\generation_results\\multi_pass\\annotations\\z-ai__glm-5_ReAct.csv",
+  "prediction_file": "generation_results/multi_pass/annotations/z-ai__glm-5_ReAct.csv",
   "total_gold_instances": 1000,
   "total_gold_sentences": 990,
   "unknown_prediction_sentence_count": 0,
